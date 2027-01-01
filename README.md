@@ -45,6 +45,12 @@
 
 Доска в FigJam: [открыть](https://www.figma.com/board/TjKEi3iDaO1ci3rczGZ9Jn/Untitled?node-id=0-1&t=Fx8bbNWannGmyJC1-1)
 
+## Вайрфрейм
+
+![Вайрфрейм — десктоп](wireframe-desktop.png)
+
+![Вайрфрейм — телефон](wireframe-mobile.png)
+
 ## Главные выводы
 
 1. **Размер — главная проблема.** Нужны точная сетка в сантиметрах для каждого товара и отзывы о посадке.
